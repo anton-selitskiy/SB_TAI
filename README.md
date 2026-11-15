@@ -38,4 +38,7 @@
 [__week12__](./Week12/) __Sequence Modelling__
 - Word2Vec and RNN
 
+[__week13__](./Week13/) __BERT and GPT, RLHF__
+- Reinforcement Learning in LLMs
+
 [__Projects Description__](Progects.md)  [__GPU guide__](Jetstream2_GPU_Guide.md)

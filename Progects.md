@@ -1,6 +1,32 @@
 # ESE 561 Final Project Options
 
-Oct 3, 2026 · @Anton
+Oct 3, 2026 · Updated November 15, 2026
+
+## Deliverables and timeline
+
+Four deliverables, each building on the last.
+
+| Due | Deliverable | What it contains |
+| --- | --- | --- |
+| Nov 23, 2026 | Proposal (<1 page) | Track, question, method, data, baseline, metric, compute estimate, and what a negative result would look like |
+| Nov 30, 2026 | Checkpoint (10 min meeting) | A first result, even a small one; any change of plan |
+| Dec 7, 2026 | Presentation (10 min + questions) | In person or zoom |
+
+
+## Grading
+
+The project is graded out of 30 points. A clean negative result, honestly analyzed, can earn full marks.
+
+| Component | Points | What earns them |
+| --- | --- | --- |
+| Proposal | 5 | A clear, answerable question; a realistic plan; a baseline and a metric chosen in advance |
+| Checkpoint | 5 | Working baseline and a first experiment on time |
+| Presentation | 20 | Clear story in 15 minutes; answers to questions |
+| **Total** | **30** |  |
+
+
+- **Office hours.** Write me with any questions, ideas appear in conversations.
+
 
 Four project options for the final project (30% of the grade). Each connects to a part of the course and has a working library implementation to start from; GPU access is provided.
 
@@ -23,7 +49,7 @@ Train an agent to play Breakout (or another Atari game) from raw pixels, reprodu
 
 1. A working DQN on `BreakoutDeterministic-v4` or `ALE/Breakout-v5`, with a learning curve (episode return vs. frames).
 2. Ablations: remove the target network, then the replay buffer; compare learning curves.
-3. A gameplay video of the trained agent, and a 4-page report.
+3. A gameplay video of the trained agent.
 
 **Starting points**
 
@@ -47,7 +73,7 @@ Train an actor-critic agent with recurrent memory to play Kung-Fu Master, a game
 1. A recurrent actor-critic (CNN + LSTM) on `KungFuMasterDeterministic-v0` or `ALE/KungFuMaster-v5`, trained on parallel game copies.
 2. Comparison with a memoryless agent: one frame, and 4 stacked frames, without an LSTM.
 3. A small sanity check first: CartPole with velocities hidden, where a memoryless policy fails and memory fixes it.
-4. A gameplay video and a 4-page report.
+4. A gameplay video.
 
 **Starting points**
 
@@ -96,7 +122,7 @@ Build an agent that answers questions it cannot answer alone, by deciding which 
 1. An agent with at least three tools, for example a calculator, a search over course notes or another document collection, and a Python or SQL tool.
 2. A test set of 30 or more questions with known answers, and the agent's accuracy on it.
 3. A failure analysis from the agent's traces: wrong tool, wrong arguments, loops, made-up answers. Then one fix and its measured effect.
-4. A demo and a 4-page report.
+4. A demo.
 
 **Starting points**
 
@@ -112,5 +138,3 @@ Build an agent that answers questions it cannot answer alone, by deciding which 
 - Learning curves average at least 3 random seeds, with the spread shown.
 - Report the compute used: GPU hours or API cost.
 - Final presentation: 15 minutes, including a video or a live trace of the agent.
-
-Deadline for the proposal November 9.
