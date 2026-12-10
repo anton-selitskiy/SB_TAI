@@ -42,3 +42,5 @@
 - Reinforcement Learning in LLMs
 
 [__Projects Description__](Progects.md)  [__GPU guide__](Jetstream2_GPU_Guide.md)
+
+[__Students' Projects__](final_progects.md)
