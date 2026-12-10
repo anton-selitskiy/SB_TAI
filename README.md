@@ -41,6 +41,6 @@
 [__week13__](./Week13/) __BERT and GPT, RLHF__
 - Reinforcement Learning in LLMs
 
-[__Projects Description__](Progects.md)  [__GPU guide__](Jetstream2_GPU_Guide.md)
+[__Projects Description__](Projects.md)  [__GPU guide__](Jetstream2_GPU_Guide.md)
 
-[__Students' Projects__](final_progects.md)
+[__Students' Projects__](final_projects.md)
